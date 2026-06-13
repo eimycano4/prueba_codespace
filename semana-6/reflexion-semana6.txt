@@ -1,0 +1,21 @@
+Reflexión - Semana 4
+
+Las plataformas digitales necesitan recibir información de manera organizada
+para poder procesarla correctamente. Cuando los datos se envían en formatos estructurados,
+el sistema puede interpretarlos de forma automática y reducir la posibilidad de errores.
+
+El uso de JSON permite que cada dato tenga una estructura definida, 
+facilitando su lectura por parte de las aplicaciones. 
+De esta manera, los reportes enviados por los ciudadanos pueden clasificarse
+según su tipo y ser dirigidos al área encargada de atenderlos.
+
+Además, este método mejora la eficiencia en la gestión de la información,
+ ya que evita procesos manuales y acelera la atención de solicitudes. 
+También permite almacenar los datos de forma ordenada para futuras consultas.
+
+Otro beneficio importante es la posibilidad de generar estadísticas y analizar
+tendencias dentro de una comunidad. Esto ayuda a identificar los problemas más
+frecuentes y a tomar decisiones basadas en información real.
+El uso de peticiones POST junto con formatos como JSON es fundamental
+para desarrollar aplicaciones modernas, eficientes y capaces de gestionar
+información de manera segura y organizada.
